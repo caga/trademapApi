@@ -1,0 +1,11 @@
+tradeReports
+venv
+lu
+os
+sys
+dt
+*.ipynb
+asyncio
+requests
+.ipynb_checkpoints
+__pycache__
